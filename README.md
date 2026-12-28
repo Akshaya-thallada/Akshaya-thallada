@@ -7,12 +7,12 @@
 
 **Building thoughtful software at the intersection of AI, data and the web.**
 
-<a href="https://github.com/akshayathallada">
+<a href="https://github.com/Akshaya-thallada">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=7C6EE6&center=true&vCenter=true&width=650&lines=Computer+Science+%26+Data+Science+undergraduate;Exploring+AI%2C+ML+%26+NLP;Building+useful%2C+human-centered+projects;Always+learning.+Always+building." alt="Typing animation" />
 </a>
 
 <p>
-  <a href="https://github.com/akshayathallada"><img src="https://img.shields.io/badge/GitHub-akshayathallada-181717?style=flat&logo=github&logoColor=white" alt="GitHub"/></a>
+  <a href="https://github.com/akshayathallada"><img src="https://img.shields.io/badge/GitHub-Akshaya-thallada-181717?style=flat&logo=github&logoColor=white" alt="GitHub"/></a>
   <a href="https://www.linkedin.com/in/akshaya-thallada-390ab933b/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:thalladaakshaya@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://protofilo-wheat-nine.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Explore-7C6EE6?style=flat&logo=vercel&logoColor=white" alt="Portfolio"/></a>
@@ -45,14 +45,14 @@ A few projects that reflect what I enjoy building. Open the repositories to expl
       <p><strong>AI-powered government scheme assistance</strong></p>
       <p>A Flask-based application designed to help people discover relevant government schemes from a rural-issue description or image. Uses an offline Ollama-powered workflow and RAG concepts, with multilingual support planned across Hindi, Telugu, Tamil, Bengali, Marathi and English.</p>
       <p><sub>Python · Flask · Ollama · RAG · NLP</sub></p>
-      <p><a href="https://github.com/akshayathallada">Find project in my repositories ↗</a></p>
+      <p><a href="https://github.com/Akshaya-thallada">Find project in my repositories ↗</a></p>
     </td>
     <td width="50%" valign="top">
       <h3>🧭 AP Personalized Job Planner</h3>
       <p><strong>AI/ML-assisted career planning</strong></p>
       <p>An AI/ML- and NLP-oriented project focused on helping users explore and plan career opportunities that align with their interests and goals.</p>
       <p><sub>Python · AI/ML · NLP</sub></p>
-      <p><a href="https://github.com/akshayathallada">Find project in my repositories ↗</a></p>
+      <p><a href="https://github.com/Akshaya-thallada">Find project in my repositories ↗</a></p>
     </td>
   </tr>
   <tr>
@@ -66,7 +66,7 @@ A few projects that reflect what I enjoy building. Open the repositories to expl
     <td width="50%" valign="top">
       <h3>🔎 More experiments</h3>
       <p>I also explore ideas across software development, data and intelligent applications. Visit my repositories for the latest work and code.</p>
-      <p><a href="https://github.com/akshayathallada?tab=repositories">Browse all repositories ↗</a></p>
+      <p><a href="https://github.com/Akshaya-thallada?tab=repositories">Browse all repositories ↗</a></p>
     </td>
   </tr>
 </table>
@@ -138,7 +138,7 @@ I'm happy to connect with developers, learn from the community, collaborate on m
 <a href="mailto:thalladaakshaya@gmail.com"><img src="https://img.shields.io/badge/EMAIL-thalladaakshaya%40gmail.com-7C6EE6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Akshaya"/></a>
 
 <a href="https://www.linkedin.com/in/akshaya-thallada-390ab933b/">LinkedIn</a> ·
-<a href="https://github.com/akshayathallada">GitHub</a> ·
+<a href="https://github.com/Akshaya-thallada">GitHub</a> ·
 <a href="https://protofilo-wheat-nine.vercel.app/">Portfolio</a>
 
 <br/><br/>
