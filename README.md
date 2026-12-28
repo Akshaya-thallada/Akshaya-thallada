@@ -103,34 +103,35 @@ A few projects that reflect what I enjoy building. Open the repositories to expl
 - Built responsive web pages using HTML, CSS and JavaScript.
 - Deployed work using GitHub Pages.
 
-## ◈ GitHub at a glance
+
+
+<h2 align="center">◈ GitHub at a glance</h2>
 
 <div align="center">
 
-
-<div align="center">
-
-  <!-- GitHub Stats - Light Mode -->
   <a href="https://github.com/Akshaya-thallada">
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=Akshaya-thallada&show_icons=true&hide_border=true&include_all_commits=true&rank_icon=github#gh-light-mode-only" alt="GitHub Stats"/>
-    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Akshaya-thallada&layout=compact&hide_border=true#gh-light-mode-only" alt="Top Languages"/>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Akshaya-thallada&show_icons=true&hide_border=true&include_all_commits=true&rank_icon=github&theme=github_dark"/>
+      <img height="165" src="https://github-readme-stats.vercel.app/api?username=Akshaya-thallada&show_icons=true&hide_border=true&include_all_commits=true&rank_icon=github" alt="GitHub Stats"/>
+    </picture>
   </a>
 
-  <!-- GitHub Stats - Dark Mode -->
   <a href="https://github.com/Akshaya-thallada">
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=Akshaya-thallada&show_icons=true&hide_border=true&include_all_commits=true&rank_icon=github&theme=github_dark#gh-dark-mode-only" alt="GitHub Stats Dark"/>
-    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Akshaya-thallada&layout=compact&hide_border=true&theme=github_dark#gh-dark-mode-only" alt="Top Languages Dark"/>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Akshaya-thallada&layout=compact&hide_border=true&theme=github_dark"/>
+      <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Akshaya-thallada&layout=compact&hide_border=true" alt="Top Languages"/>
+    </picture>
   </a>
 
   <br/><br/>
 
-  <!-- Contribution Graph - Light Mode -->
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Akshaya-thallada&bg_color=ffffff&color=5b5b70&line=7c6ee6&point=7c6ee6&area=true&hide_border=true#gh-light-mode-only" alt="Contribution Graph"/>
-
-  <!-- Contribution Graph - Dark Mode -->
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Akshaya-thallada&bg_color=0d1117&color=c9d1d9&line=a78bfa&point=a78bfa&area=true&hide_border=true#gh-dark-mode-only" alt="Contribution Graph Dark"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Akshaya-thallada&bg_color=0d1117&color=c9d1d9&line=a78bfa&point=a78bfa&area=true&hide_border=true"/>
+    <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Akshaya-thallada&bg_color=ffffff&color=5b5b70&line=7c6ee6&point=7c6ee6&area=true&hide_border=true" alt="Contribution Activity Graph"/>
+  </picture>
 
 </div>
+
 
 
 ## ◈ Certifications
