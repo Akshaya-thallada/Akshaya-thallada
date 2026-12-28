@@ -106,12 +106,12 @@ A few projects that reflect what I enjoy building. Open the repositories to expl
 
 <div align="center">
 
-<a href="https://github.com/akshayathallada">
+<a href="https://github.com/Akshaya-thallada">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=akshayathallada&show_icons=true&hide_border=true&include_all_commits=true&rank_icon=github#gh-light-mode-only" alt="GitHub stats for Akshaya"/>
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akshayathallada&layout=compact&hide_border=true#gh-light-mode-only" alt="Top languages"/>
 </a>
 
-<a href="https://github.com/akshayathallada">
+<a href="https://github.com/Akshaya-thallada">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=akshayathallada&show_icons=true&hide_border=true&include_all_commits=true&rank_icon=github&theme=github_dark#gh-dark-mode-only" alt="GitHub stats for Akshaya (dark)"/>
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akshayathallada&layout=compact&hide_border=true&theme=github_dark#gh-dark-mode-only" alt="Top languages (dark)"/>
 </a>
