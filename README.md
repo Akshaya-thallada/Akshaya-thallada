@@ -11,7 +11,9 @@
 </a>
 
 <p>
-  <a href="https://github.com/Akshaya-thallada"><img src="https://img.shields.io/badge/GitHub-Akshaya-thallada-181717?style=flat&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://github.com/Akshaya-thallada">
+  <img src="https://img.shields.io/badge/GitHub-Akshaya--thallada-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
   <a href="https://www.linkedin.com/in/akshaya-thallada-390ab933b/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:thalladaakshaya@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://protofilo-wheat-nine.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Explore-7C6EE6?style=flat&logo=vercel&logoColor=white" alt="Portfolio"/></a>
@@ -105,22 +107,31 @@ A few projects that reflect what I enjoy building. Open the repositories to expl
 
 <div align="center">
 
-<a href="https://github.com/Akshaya-thallada">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Akshaya-thallada&show_icons=true&hide_border=true&include_all_commits=true&rank_icon=github#gh-light-mode-only" alt="GitHub stats for Akshaya"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Akshaya-thallada&layout=compact&hide_border=true#gh-light-mode-only" alt="Top languages"/>
-</a>
 
-<a href="https://github.com/Akshaya-thallada">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Akshaya-thallada&show_icons=true&hide_border=true&include_all_commits=true&rank_icon=github&theme=github_dark#gh-dark-mode-only" alt="GitHub stats for Akshaya (dark)"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Akshaya-thallada&layout=compact&hide_border=true&theme=github_dark#gh-dark-mode-only" alt="Top languages (dark)"/>
-</a>
+<div align="center">
 
-<br/>
+  <!-- GitHub Stats - Light Mode -->
+  <a href="https://github.com/Akshaya-thallada">
+    <img height="165" src="https://github-readme-stats.vercel.app/api?username=Akshaya-thallada&show_icons=true&hide_border=true&include_all_commits=true&rank_icon=github#gh-light-mode-only" alt="GitHub Stats"/>
+    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Akshaya-thallada&layout=compact&hide_border=true#gh-light-mode-only" alt="Top Languages"/>
+  </a>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Akshaya-thallada&bg_color=ffffff&color=5b5b70&line=7c6ee6&point=7c6ee6&area=true&hide_border=true#gh-light-mode-only" alt="Contribution activity graph"/>
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Akshaya-thallada&bg_color=0d1117&color=c9d1d9&line=a78bfa&point=a78bfa&area=true&hide_border=true#gh-dark-mode-only" alt="Contribution activity graph (dark)"/>
+  <!-- GitHub Stats - Dark Mode -->
+  <a href="https://github.com/Akshaya-thallada">
+    <img height="165" src="https://github-readme-stats.vercel.app/api?username=Akshaya-thallada&show_icons=true&hide_border=true&include_all_commits=true&rank_icon=github&theme=github_dark#gh-dark-mode-only" alt="GitHub Stats Dark"/>
+    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Akshaya-thallada&layout=compact&hide_border=true&theme=github_dark#gh-dark-mode-only" alt="Top Languages Dark"/>
+  </a>
+
+  <br/><br/>
+
+  <!-- Contribution Graph - Light Mode -->
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Akshaya-thallada&bg_color=ffffff&color=5b5b70&line=7c6ee6&point=7c6ee6&area=true&hide_border=true#gh-light-mode-only" alt="Contribution Graph"/>
+
+  <!-- Contribution Graph - Dark Mode -->
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Akshaya-thallada&bg_color=0d1117&color=c9d1d9&line=a78bfa&point=a78bfa&area=true&hide_border=true#gh-dark-mode-only" alt="Contribution Graph Dark"/>
 
 </div>
+
 
 ## ◈ Certifications
 
