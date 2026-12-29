@@ -5,7 +5,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-    <img alt="Thallada Akshaya — CSE (Data Science), AI/ML & Web Builder" src="./assets/hero-dark.svg" width="100%" />
+    <img alt="Thallada Akshaya — CSE (Data Science), Software Development & Data" src="./assets/hero-dark.svg" width="100%" />
   </picture>
 </a>
 
@@ -23,7 +23,7 @@
 
 <!-- ✦ LIVE TYPING TAGLINE -->
 <a href="https://github.com/Akshaya-thallada">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3200&pause=1100&color=7C6EE6&center=true&vCenter=true&width=680&lines=Computer+Science+%26+Data+Science+undergraduate+(9.16+CGPA);Building+human-centered+AI%2C+RAG+%26+NLP+systems;Shipping+full-stack+apps+with+Python%2C+React+%26+Flask;Always+learning.+Always+building.+Open+to+roles+%F0%9F%9A%80" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3200&pause=1100&color=7C6EE6&center=true&vCenter=true&width=680&lines=Computer+Science+%26+Data+Science+undergraduate+(9.16+CGPA);Open+to+Data+Science+%26+Software+Engineering+roles;Building+clean+software+with+Python%2C+Java%2C+SQL+%26+React;Always+learning.+Always+building." alt="Typing animation" />
 </a>
 
 <!-- ✦ SOCIAL & ACTION BADGES -->
@@ -47,55 +47,28 @@
 ## ◈ About Me
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/terminal-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/terminal-light.svg" />
-  <img alt="Akshaya Thallada interactive terminal profile card" src="./assets/terminal-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/about-light.svg" />
+  <img alt="About Thallada Akshaya — Education, open roles, and core strengths" src="./assets/about-dark.svg" width="100%" />
 </picture>
 
 <br/>
 
 > *Curious by nature. Practical by design.*
 
-I'm a **Computer Science & Engineering** undergraduate specializing in **Data Science** at **Malla Reddy Engineering College for Women, Hyderabad** (Class of 2027), maintaining a **9.16 / 10 CGPA through Semester 6**. I love turning complex ideas into practical, accessible software — especially where **AI, data, and human-centered web design** meet.
+I'm a **Computer Science & Engineering** undergraduate specializing in **Data Science** at **Malla Reddy Engineering College for Women, Hyderabad** (Class of 2027), maintaining a **9.16 / 10 CGPA through Semester 6**. I enjoy solving real-world problems through clean code, thoughtful software design, and data-driven decision making.
 
-<!-- ✦ INTERACTIVE EXPANDABLE PROFILE DRAWERS -->
-<details>
-  <summary><b>⚡ Click to expand — What I'm focused on &amp; what I value</b></summary>
-  <br/>
-
-  - 🎓 **Education:** B.Tech CSE — Data Science · MRECW Hyderabad *(2023 – 2027)*
-  - 🧠 **AI / ML &amp; GenAI:** Natural Language Processing, NLTK, offline LLM workflows (Ollama), and Retrieval-Augmented Generation (RAG)
-  - 🛠️ **Building:** Practical full-stack apps using Python, Flask, FastAPI, React, REST APIs, SQL, and Microsoft Azure
-  - ✨ **What I value:** Clear problem-solving, continuous learning, user-focused thinking, and genuinely useful technology
-  - 🌱 **Open To:** Software development, data analytics, and AI/ML internships or fresher opportunities
-  - 📍 **Based In:** Hyderabad, India *(IST · UTC+5:30)*
-
-</details>
-
-<details>
-  <summary><b>📄 Click to expand — Quick profile snapshot (<code>akshaya.json</code>)</b></summary>
-  <br/>
-
-```json
-{
-  "handle": "Akshaya-thallada",
-  "role": "CSE (Data Science) Undergraduate · Class of 2027",
-  "institution": "Malla Reddy Engineering College for Women, Hyderabad",
-  "cgpa": "9.16 / 10 (through Semester 6)",
-  "interests": ["AI / ML", "Generative AI", "NLP & NLTK", "RAG", "Full-Stack Web", "SQL & Data"],
-  "open_to": ["Internships", "Fresher SWE Roles", "AI/ML & Data Projects"],
-  "portfolio": "https://protofilo-wheat-nine.vercel.app/",
-  "contact": "thalladaakshaya@gmail.com"
-}
-```
-
-</details>
+- 💼 **Open to:** Entry-level roles and internships in **Data Science, Data Analytics, and Software Development**
+- 📊 **Data focus:** Python, SQL, exploratory data analysis, dashboards, and applied modeling
+- 💻 **Software focus:** Strong CS fundamentals (DSA, OOP, DBMS), REST APIs, and full-stack web apps with React, Flask & Java
+- ✨ **What I value:** Clear problem-solving, continuous learning, and building dependable, user-friendly software
 
 <br/>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/domains-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/domains-light.svg" />
-  <img alt="Four core engineering pillars: AI/ML & NLP, GenAI & RAG, Full-Stack Web, Data & Cloud" src="./assets/domains-dark.svg" width="100%" />
+  <img alt="Four core pillars: Data Science, Software Engineering, Web Development, Databases and Cloud" src="./assets/domains-dark.svg" width="100%" />
 </picture>
 
 <picture>
@@ -373,10 +346,10 @@ Interactive showcase — click **Inspect highlights** inside any card to peek un
   <br/>
 
   > **Q: What kind of problem gets me excited to open VS Code right away?**  
-  > **A:** Anything where an intelligent model (NLP, RAG, or classic ML) directly saves someone real effort — like helping a rural citizen find a scheme in their own language or giving a student a clearer career roadmap.
+  > **A:** Turning messy data into clear insights or building a clean, reliable web app that saves real people time and effort.
 
   > **Q: Dark mode or light mode?**  
-  > **A:** This entire profile adapts automatically to *your* GitHub theme! Toggle GitHub's appearance settings to watch every custom banner, card, timeline, and wave morph live. ✨
+  > **A:** This entire profile adapts automatically to *your* GitHub theme! Toggle GitHub's appearance settings to watch every custom banner, card, timeline, and wave switch live. ✨
 
 </details>
 
@@ -388,7 +361,7 @@ Interactive showcase — click **Inspect highlights** inside any card to peek un
 
 <div align="center">
 
-I'm always glad to connect with fellow developers, learn from the community, collaborate on thoughtful projects, and explore **early-career / internship opportunities** in software development, data analytics, and AI/ML.
+I'm always glad to connect with fellow developers, learn from the community, collaborate on thoughtful projects, and explore **entry-level & internship opportunities** in **Data Science, Data Analytics, and Software Development**.
 
 <br/>
 
