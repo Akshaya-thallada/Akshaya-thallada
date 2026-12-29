@@ -1,159 +1,406 @@
 <div align="center">
 
-# ✦ THALLADA AKSHAYA
-
-### Computer Science & Engineering · Data Science
-
-**Building thoughtful software at the intersection of AI, data and the web.**
-
-<a href="https://github.com/Akshaya-thallada">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=7C6EE6&center=true&vCenter=true&width=650&lines=Computer+Science+%26+Data+Science+undergraduate;Exploring+AI%2C+ML+%26+NLP;Building+useful%2C+human-centered+projects;Always+learning.+Always+building." alt="Typing animation" />
+<!-- ✦ BESPOKE ANIMATED HERO (AUTO DARK / LIGHT THEME) -->
+<a href="https://protofilo-wheat-nine.vercel.app/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+    <img alt="Thallada Akshaya — CSE (Data Science), AI/ML & Web Builder" src="./assets/hero-dark.svg" width="100%" />
+  </picture>
 </a>
 
+<br/><br/>
+
+<!-- ✦ INTERACTIVE QUICK-JUMP NAVIGATION -->
 <p>
+  <a href="#about"><img src="https://img.shields.io/badge/01_ABOUT-111524?style=for-the-badge&logoColor=white" alt="Jump to About"/></a>
+  <a href="#projects"><img src="https://img.shields.io/badge/02_PROJECTS-111524?style=for-the-badge&logoColor=white" alt="Jump to Projects"/></a>
+  <a href="#stack"><img src="https://img.shields.io/badge/03_TECH_STACK-111524?style=for-the-badge&logoColor=white" alt="Jump to Tech Stack"/></a>
+  <a href="#journey"><img src="https://img.shields.io/badge/04_JOURNEY-111524?style=for-the-badge&logoColor=white" alt="Jump to Journey"/></a>
+  <a href="#analytics"><img src="https://img.shields.io/badge/05_ANALYTICS-111524?style=for-the-badge&logoColor=white" alt="Jump to Analytics"/></a>
+  <a href="#connect"><img src="https://img.shields.io/badge/06_CONNECT-7C6EE6?style=for-the-badge&logoColor=white" alt="Jump to Connect"/></a>
+</p>
+
+<!-- ✦ LIVE TYPING TAGLINE -->
 <a href="https://github.com/Akshaya-thallada">
-  <img src="https://img.shields.io/badge/GitHub-Akshaya--thallada-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3200&pause=1100&color=7C6EE6&center=true&vCenter=true&width=680&lines=Computer+Science+%26+Data+Science+undergraduate+(9.16+CGPA);Building+human-centered+AI%2C+RAG+%26+NLP+systems;Shipping+full-stack+apps+with+Python%2C+React+%26+Flask;Always+learning.+Always+building.+Open+to+roles+%F0%9F%9A%80" alt="Typing animation" />
 </a>
-  <a href="https://www.linkedin.com/in/akshaya-thallada-390ab933b/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:thalladaakshaya@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://protofilo-wheat-nine.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Explore-7C6EE6?style=flat&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+
+<!-- ✦ SOCIAL & ACTION BADGES -->
+<p>
+  <a href="https://www.linkedin.com/in/akshaya-thallada-390ab933b/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:thalladaakshaya@gmail.com"><img src="https://img.shields.io/badge/Email-thalladaakshaya%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://protofilo-wheat-nine.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Live_Site-7C6EE6?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://github.com/Akshaya-thallada?tab=repositories"><img src="https://img.shields.io/badge/Repositories-21_Public-0D9488?style=flat-square&logo=github&logoColor=white" alt="Repositories"/></a>
 </p>
 
 </div>
 
----
+<!-- ✦ SECTION DIVIDER -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+  <img alt="" src="./assets/divider-light.svg" width="100%" />
+</picture>
 
-## ◈ A little about me
+<a id="about"></a>
 
-I'm a Computer Science and Engineering undergraduate specializing in **Data Science** at **Malla Reddy Engineering College for Women, Hyderabad** (Class of 2027), with a **9.16/10 CGPA through Semester 6**.
+## ◈ About Me
 
-I enjoy turning ideas into practical applications and exploring how intelligent systems can solve real-world problems. My current interests include **Python development, machine learning, natural language processing, and building useful web applications**.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/terminal-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/terminal-light.svg" />
+  <img alt="Akshaya Thallada interactive terminal profile card" src="./assets/terminal-dark.svg" width="100%" />
+</picture>
 
-- 🎓 B.Tech CSE — Data Science · Expected 2027
-- 🧠 Exploring AI/ML, NLP and retrieval-augmented generation (RAG)
-- 🛠️ Building projects with Python, Flask, web technologies and Azure
-- 🌱 Interested in software development, data analytics and AI/ML opportunities
-- 📍 Hyderabad, India
+<br/>
 
-## ◈ Selected work
+I'm a **Computer Science & Engineering** undergraduate specializing in **Data Science** at **Malla Reddy Engineering College for Women, Hyderabad** (Class of 2027), maintaining a **9.16 / 10 CGPA through Semester 6**. I love transforming complex ideas into practical, accessible software — especially where **AI, data, and clean web design** meet.
 
-A few projects that reflect what I enjoy building. Open the repositories to explore the implementation.
+<!-- ✦ INTERACTIVE EXPANDABLE PROFILE DRAWERS -->
+<details>
+  <summary><b>⚡ Click to expand — What I'm focused on &amp; currently exploring</b></summary>
+  <br/>
+
+  - 🎓 **Education:** B.Tech CSE — Data Science · MRECW Hyderabad *(2023 – 2027)*
+  - 🧠 **AI / ML &amp; GenAI:** Natural Language Processing, offline LLM workflows (Ollama), and Retrieval-Augmented Generation (RAG)
+  - 🛠️ **Building:** Practical full-stack apps using Python, Flask, FastAPI, React, Vite, and Microsoft Azure
+  - 🌱 **Open To:** Software development, data analytics, and AI/ML internships or fresher opportunities
+  - 📍 **Based In:** Hyderabad, India *(IST · UTC+5:30)*
+
+</details>
+
+<details>
+  <summary><b>📄 Click to expand — Quick profile snapshot (<code>akshaya.json</code>)</b></summary>
+  <br/>
+
+```json
+{
+  "handle": "Akshaya-thallada",
+  "role": "CSE (Data Science) Undergraduate · Class of 2027",
+  "institution": "Malla Reddy Engineering College for Women, Hyderabad",
+  "cgpa": "9.16 / 10 (through Semester 6)",
+  "interests": ["AI / ML", "NLP", "RAG", "Full-Stack Web", "Data Analytics"],
+  "open_to": ["Internships", "Fresher SWE Roles", "AI/ML & Data Projects"],
+  "portfolio": "https://protofilo-wheat-nine.vercel.app/",
+  "contact": "thalladaakshaya@gmail.com"
+}
+```
+
+</details>
+
+<br/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/domains-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/domains-light.svg" />
+  <img alt="Four core engineering pillars: AI/ML & NLP, GenAI & RAG, Full-Stack Web, Data & Cloud" src="./assets/domains-dark.svg" width="100%" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+  <img alt="" src="./assets/divider-light.svg" width="100%" />
+</picture>
+
+<a id="projects"></a>
+
+## ◈ Featured Projects
+
+Interactive showcase — click **Inspect highlights** inside any card to peek under the hood, or jump straight to the source repository.
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h3>🌾 BharatSaarthi</h3>
-      <p><strong>AI-powered government scheme assistance</strong></p>
-      <p>A Flask-based application designed to help people discover relevant government schemes from a rural-issue description or image. Uses an offline Ollama-powered workflow and RAG concepts, with multilingual support planned across Hindi, Telugu, Tamil, Bengali, Marathi and English.</p>
-      <p><sub>Python · Flask · Ollama · RAG · NLP</sub></p>
-      <p><a href="https://github.com/Akshaya-thallada">Find project in my repositories ↗</a></p>
+      <p><strong>Offline voice-first AI for rural India</strong></p>
+      <p>Digital village helper designed to guide citizens through healthcare, farming, and government schemes — offline and in local languages using RAG concepts.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-151A2C?style=flat-square&logo=python&logoColor=A78BFA" alt="Python"/>
+        <img src="https://img.shields.io/badge/Flask-151A2C?style=flat-square&logo=flask&logoColor=2DD4BF" alt="Flask"/>
+        <img src="https://img.shields.io/badge/Ollama-151A2C?style=flat-square" alt="Ollama"/>
+        <img src="https://img.shields.io/badge/RAG-151A2C?style=flat-square" alt="RAG"/>
+      </p>
+      <details>
+        <summary>▸ Inspect highlights</summary>
+        <ul>
+          <li>Accepts rural-issue descriptions or image input to match relevant schemes</li>
+          <li>Offline-first workflow paired with local Ollama inference</li>
+          <li>Multilingual roadmap across Hindi, Telugu, Tamil, Bengali, Marathi &amp; English</li>
+          <li>Includes both a web demo and Python demo scripts</li>
+        </ul>
+      </details>
+      <br/>
+      <a href="https://github.com/Akshaya-thallada/ai_for_bharat1"><img src="https://img.shields.io/badge/View_Repository-↗-7C6EE6?style=for-the-badge" alt="BharatSaarthi Repo"/></a>
     </td>
     <td width="50%" valign="top">
-      <h3>🧭 AP Personalized Job Planner</h3>
-      <p><strong>AI/ML-assisted career planning</strong></p>
-      <p>An AI/ML- and NLP-oriented project focused on helping users explore and plan career opportunities that align with their interests and goals.</p>
-      <p><sub>Python · AI/ML · NLP</sub></p>
-      <p><a href="https://github.com/Akshaya-thallada">Find project in my repositories ↗</a></p>
+      <h3>🧭 AI Career Guidance Platform</h3>
+      <p><strong>Personalized career &amp; placement intelligence</strong></p>
+      <p>Full-stack AI platform helping students build tailored career roadmaps from their academic profile, skills, projects, and goals.</p>
+      <p>
+        <img src="https://img.shields.io/badge/React_18-151A2C?style=flat-square&logo=react&logoColor=60A5FA" alt="React"/>
+        <img src="https://img.shields.io/badge/Tailwind-151A2C?style=flat-square&logo=tailwindcss&logoColor=2DD4BF" alt="Tailwind"/>
+        <img src="https://img.shields.io/badge/FastAPI-151A2C?style=flat-square&logo=fastapi&logoColor=34D399" alt="FastAPI"/>
+        <img src="https://img.shields.io/badge/Vite-151A2C?style=flat-square&logo=vite&logoColor=FBBF24" alt="Vite"/>
+      </p>
+      <details>
+        <summary>▸ Inspect highlights</summary>
+        <ul>
+          <li>Interactive charts powered by Recharts for skill &amp; progress insights</li>
+          <li>Document dropzone &amp; profile-driven recommendation workflow</li>
+          <li>Modern React + Tailwind frontend connected to a Python Uvicorn API</li>
+          <li>One-click local launcher script (<code>start.bat</code>) for quick setup</li>
+        </ul>
+      </details>
+      <br/>
+      <a href="https://github.com/Akshaya-thallada/Ai-Carrier-guidance"><img src="https://img.shields.io/badge/View_Repository-↗-0D9488?style=for-the-badge" alt="AI Career Guidance Repo"/></a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>✦ Personal Portfolio</h3>
-      <p><strong>A home for my work and learning</strong></p>
-      <p>A responsive portfolio website presenting my projects, skills and professional profile.</p>
-      <p><sub>HTML · CSS · JavaScript</sub></p>
-      <p><a href="https://protofilo-wheat-nine.vercel.app/">View live portfolio ↗</a></p>
+      <h3>💊 PharmaCMS (Auxio)</h3>
+      <p><strong>Full-stack complaint management system</strong></p>
+      <p>Containerized web application for tracking, reviewing, uploading, and reporting pharmaceutical complaints end to end.</p>
+      <p>
+        <img src="https://img.shields.io/badge/React-151A2C?style=flat-square&logo=react&logoColor=60A5FA" alt="React"/>
+        <img src="https://img.shields.io/badge/Redux-151A2C?style=flat-square&logo=redux&logoColor=A78BFA" alt="Redux"/>
+        <img src="https://img.shields.io/badge/Python-151A2C?style=flat-square&logo=python&logoColor=2DD4BF" alt="Python"/>
+        <img src="https://img.shields.io/badge/Docker-151A2C?style=flat-square&logo=docker&logoColor=60A5FA" alt="Docker"/>
+      </p>
+      <details>
+        <summary>▸ Inspect highlights</summary>
+        <ul>
+          <li>Multi-page workflow: Dashboard, Complaint List, Upload, Detail &amp; Reports</li>
+          <li>Authentication flow, settings view &amp; centralized Redux state</li>
+          <li>Python backend with Alembic migrations &amp; SQLite database</li>
+          <li>Production-ready Nginx &amp; Dockerfile packaging</li>
+        </ul>
+      </details>
+      <br/>
+      <a href="https://github.com/Akshaya-thallada/auxio"><img src="https://img.shields.io/badge/View_Repository-↗-7C6EE6?style=for-the-badge" alt="Auxio PharmaCMS Repo"/></a>
     </td>
     <td width="50%" valign="top">
-      <h3>🔎 More experiments</h3>
-      <p>I also explore ideas across software development, data and intelligent applications. Visit my repositories for the latest work and code.</p>
-      <p><a href="https://github.com/Akshaya-thallada?tab=repositories">Browse all repositories ↗</a></p>
+      <h3>✦ Personal Portfolio</h3>
+      <p><strong>Editorial home for my work &amp; story</strong></p>
+      <p>Responsive static website crafted with custom typography, dark obsidian-violet-teal styling, and interactive navigation showcasing my projects and credentials.</p>
+      <p>
+        <img src="https://img.shields.io/badge/HTML5-151A2C?style=flat-square&logo=html5&logoColor=FB7185" alt="HTML5"/>
+        <img src="https://img.shields.io/badge/CSS3-151A2C?style=flat-square&logo=css3&logoColor=60A5FA" alt="CSS3"/>
+        <img src="https://img.shields.io/badge/JavaScript-151A2C?style=flat-square&logo=javascript&logoColor=FBBF24" alt="JavaScript"/>
+        <img src="https://img.shields.io/badge/Vercel-151A2C?style=flat-square&logo=vercel&logoColor=FFFFFF" alt="Vercel"/>
+      </p>
+      <details>
+        <summary>▸ Inspect highlights</summary>
+        <ul>
+          <li>Responsive layout with custom dark palette &amp; gradient accents</li>
+          <li>Highlights BharatSaarthi, AI Career Guidance, SignLearn &amp; internships</li>
+          <li>Fast zero-backend deployment hosted on Vercel</li>
+        </ul>
+      </details>
+      <br/>
+      <a href="https://protofilo-wheat-nine.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-↗-0D9488?style=for-the-badge" alt="Live Portfolio"/></a>
+      &nbsp;
+      <a href="https://github.com/Akshaya-thallada/protofilo"><img src="https://img.shields.io/badge/Source-↗-1F2937?style=for-the-badge" alt="Portfolio Repo"/></a>
     </td>
   </tr>
 </table>
 
-> **Repository links:** The two project cards above currently point to my GitHub repository list because I haven't verified the exact repository slugs yet. I'll replace these with direct project links once the repositories are confirmed.
+<!-- ✦ INTERACTIVE ARCHIVE DRAWER -->
+<details>
+  <summary><b>🔎 Click to explore more projects &amp; lab experiments (10+ repositories)</b></summary>
+  <br/>
 
-## ◈ Tech I work with
+  | Project | Domain | Stack | Link |
+  | :--- | :--- | :--- | :---: |
+  | **Health Insurance Claim Fraud Detection (`IPD1`)** | ML · Healthcare | Python · Flask · HTML | [Repo ↗](https://github.com/Akshaya-thallada/IPD1) |
+  | **Retina Segmentation (`IPD2`)** | Deep Learning · Imaging | Python · Keras | [Repo ↗](https://github.com/Akshaya-thallada/IPD2) |
+  | **Heart Disease Prediction (`edunet`)** | ML · Data Science | Jupyter Notebook | [Repo ↗](https://github.com/Akshaya-thallada/edunet) |
+  | **Spring Boot Backend (`nextfileld1`)** | Backend · Security | Java · Spring Boot · PostgreSQL | [Repo ↗](https://github.com/Akshaya-thallada/nextfileld1) |
+  | **Salary Regression App (`Regressionproject`)** | ML · Regression | Python · CSV Dataset | [Repo ↗](https://github.com/Akshaya-thallada/Regressionproject) |
+  | **Sentiment &amp; Blog Platform (`Mirco-IT-Internship`)** | NLP · Web | Python · HTML | [Repo ↗](https://github.com/Akshaya-thallada/Mirco-IT-Internship) |
+  | **Retail Sales Analytics (`thrinax4`)** | Data Analytics | Python | [Repo ↗](https://github.com/Akshaya-thallada/thrinax4) |
+  | **EDA, ML &amp; Student Dashboards (`thrinax*`)** | Visualization | HTML · CSS · JS | [Explore ↗](https://github.com/Akshaya-thallada?tab=repositories) |
+  | **Frontend Builds (`ApexPlanet` · `Gwing-internship`)** | Web Development | HTML · CSS · JavaScript | [ApexPlanet ↗](https://github.com/Akshaya-thallada/ApexPlanet) |
+
+</details>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+  <img alt="" src="./assets/divider-light.svg" width="100%" />
+</picture>
+
+<a id="stack"></a>
+
+## ◈ Tech Stack &amp; Toolbox
 
 <div align="center">
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=python,java,c,cpp,js,html,css" alt="Python, Java, C, C++, JavaScript, HTML and CSS"/>
+<img src="https://skillicons.dev/icons?i=python,java,c,cpp,js,html,css" alt="Python, Java, C, C++, JavaScript, HTML, CSS"/>
 
-**AI · Data · Backend · Cloud · Tools**
+<br/><br/>
 
-<img src="https://skillicons.dev/icons?i=flask,sklearn,azure,git,github,vscode" alt="Flask, scikit-learn, Azure, MySQL, Git, GitHub and VS Code"/>
+**Frontend · Backend · AI / ML**
+
+<img src="https://skillicons.dev/icons?i=react,vite,redux,tailwind,flask,fastapi,spring,sklearn" alt="React, Vite, Redux, Tailwind CSS, Flask, FastAPI, Spring Boot, scikit-learn"/>
+
+<br/><br/>
+
+**Cloud · Databases · DevOps &amp; Tools**
+
+<img src="https://skillicons.dev/icons?i=azure,mysql,postgres,docker,nginx,git,github,vscode" alt="Microsoft Azure, MySQL, PostgreSQL, Docker, Nginx, Git, GitHub, VS Code"/>
+
+<br/><br/>
+
+<sub>Core CS: Data Structures &amp; Algorithms · Object-Oriented Programming · DBMS · Machine Learning · NLP · RAG Fundamentals</sub>
 
 </div>
 
-<sub>Core concepts: Data Structures & Algorithms · Object-Oriented Programming · DBMS · Machine Learning · NLP · RAG fundamentals</sub>
+<br/>
 
-## ◈ Experience
+<details>
+  <summary><b>🗺️ Click to expand — Where I actually use each skill across my repos</b></summary>
+  <br/>
 
-**Virtual Intern — Microsoft Azure** · Edunet Foundation  
-*May 2025 – June 2025*
+  | Category | Tools | Seen In |
+  | :--- | :--- | :--- |
+  | **AI / ML &amp; GenAI** | Python, Ollama, RAG, Keras, scikit-learn, NLP | [BharatSaarthi](https://github.com/Akshaya-thallada/ai_for_bharat1) · [IPD1](https://github.com/Akshaya-thallada/IPD1) · [IPD2](https://github.com/Akshaya-thallada/IPD2) · [edunet](https://github.com/Akshaya-thallada/edunet) |
+  | **Frontend** | React 18, Vite, Redux, Tailwind, HTML/CSS/JS | [AI Career Guidance](https://github.com/Akshaya-thallada/Ai-Carrier-guidance) · [PharmaCMS](https://github.com/Akshaya-thallada/auxio) · [Portfolio](https://github.com/Akshaya-thallada/protofilo) |
+  | **Backend &amp; APIs** | Flask, FastAPI, Uvicorn, Spring Boot | [BharatSaarthi](https://github.com/Akshaya-thallada/ai_for_bharat1) · [AI Career Guidance](https://github.com/Akshaya-thallada/Ai-Carrier-guidance) · [nextfileld1](https://github.com/Akshaya-thallada/nextfileld1) |
+  | **Data &amp; Cloud** | Microsoft Azure, SQL (MySQL / PostgreSQL), Docker, Nginx | [PharmaCMS](https://github.com/Akshaya-thallada/auxio) · [nextfileld1](https://github.com/Akshaya-thallada/nextfileld1) · Edunet Azure Internship |
 
-- Practiced cloud fundamentals using Microsoft Azure, including virtual machines, storage accounts and related services.
+</details>
 
-**Frontend Development Intern** · ApexPlanet  
-*May 2025 – June 2025*
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+  <img alt="" src="./assets/divider-light.svg" width="100%" />
+</picture>
 
-- Built responsive web pages using HTML, CSS and JavaScript.
-- Deployed work using GitHub Pages.
+<a id="journey"></a>
 
+## ◈ Journey, Experience &amp; Certifications
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/journey-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/journey-light.svg" />
+  <img alt="Akshaya's engineering timeline from 2023 to 2027" src="./assets/journey-dark.svg" width="100%" />
+</picture>
 
-<h2 align="center">◈ GitHub at a glance</h2>
+<br/><br/>
 
+<details open>
+  <summary><b>💼 Internships &amp; Hands-On Experience</b></summary>
+  <br/>
+
+  - **Virtual Intern — Microsoft Azure** · *Edunet Foundation* (`May 2025 – June 2025`)
+    - Practiced cloud fundamentals on Microsoft Azure, including virtual machines, storage accounts, and related services.
+  - **Frontend Development Intern** · *ApexPlanet* (`May 2025 – June 2025`)
+    - Built responsive web pages using HTML, CSS, and JavaScript.
+    - Deployed project deliverables using GitHub Pages.
+
+</details>
+
+<details>
+  <summary><b>🏆 Certifications &amp; Credentials</b></summary>
+  <br/>
+
+  - **Python Programming** — Cisco Networking Academy
+  - **C &amp; Advanced C Programming** — Cisco Networking Academy
+  - **Cambridge English Certificate**
+
+</details>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+  <img alt="" src="./assets/divider-light.svg" width="100%" />
+</picture>
+
+<a id="analytics"></a>
+
+## ◈ GitHub Analytics
+
+<!-- ✦ BESPOKE ZERO-DOWNTIME STATS & LANGUAGE BENTO -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg" />
+  <img alt="Akshaya's verified GitHub stats and languages by project count" src="./assets/stats-dark.svg" width="100%" />
+</picture>
+
+<br/><br/>
+
+<!-- ✦ LIVE AUTO-UPDATING STREAK & CONTRIBUTION ACTIVITY -->
 <div align="center">
 
   <a href="https://github.com/Akshaya-thallada">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Akshaya-thallada&show_icons=true&hide_border=true&include_all_commits=true&rank_icon=github&theme=github_dark"/>
-      <img height="165" src="https://github-readme-stats.vercel.app/api?username=Akshaya-thallada&show_icons=true&hide_border=true&include_all_commits=true&rank_icon=github" alt="GitHub Stats"/>
-    </picture>
-  </a>
-
-  <a href="https://github.com/Akshaya-thallada">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Akshaya-thallada&layout=compact&hide_border=true&theme=github_dark"/>
-      <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Akshaya-thallada&layout=compact&hide_border=true" alt="Top Languages"/>
+      <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Akshaya-thallada&theme=tokyonight&hide_border=true&background=111524&ring=8B7CF6&fire=2DD4BF&currStreakLabel=A78BFA&sideLabels=CBD5E1&dates=8B95B2" />
+      <img height="170" src="https://streak-stats.demolab.com/?user=Akshaya-thallada&hide_border=true&background=FFFFFF&ring=6D5CE7&fire=0D9488&currStreakLabel=6D5CE7&sideLabels=334155&dates=64748B" alt="GitHub Streak Stats" />
     </picture>
   </a>
 
   <br/><br/>
 
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Akshaya-thallada&bg_color=0d1117&color=c9d1d9&line=a78bfa&point=a78bfa&area=true&hide_border=true"/>
-    <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Akshaya-thallada&bg_color=ffffff&color=5b5b70&line=7c6ee6&point=7c6ee6&area=true&hide_border=true" alt="Contribution Activity Graph"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Akshaya-thallada&bg_color=111524&color=CBD5E1&line=8B7CF6&point=2DD4BF&area=true&area_color=8B7CF6&hide_border=true&radius=12" />
+    <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=Akshaya-thallada&bg_color=FFFFFF&color=334155&line=6D5CE7&point=0D9488&area=true&area_color=7C6EE6&hide_border=true&radius=12" alt="Contribution Activity Graph" />
   </picture>
 
 </div>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+  <img alt="" src="./assets/divider-light.svg" width="100%" />
+</picture>
 
+<!-- ✦ FUN INTERACTIVE EASTER EGG -->
+<details>
+  <summary><b>🎲 Mini Interactive Corner — Click to reveal a quick fun Q&amp;A!</b></summary>
+  <br/>
 
-## ◈ Certifications
+  > **Q: What kind of problem gets me excited to open VS Code right away?**  
+  > **A:** Anything where an intelligent model (NLP, RAG, or classic ML) directly saves someone real effort — like helping a rural citizen find a scheme in their own language or giving a student a clearer career roadmap.
 
-- Python Programming — Cisco Networking Academy
-- C & Advanced C Programming — Cisco Networking Academy
-- Cambridge English Certificate
+  > **Q: Dark mode or light mode?**  
+  > **A:** This entire profile adapts automatically to *your* GitHub theme! Toggle GitHub's appearance settings to watch every custom banner, card, timeline, and wave morph live. ✨
 
-## ◈ Let's connect
+</details>
 
-I'm happy to connect with developers, learn from the community, collaborate on meaningful projects and explore early-career opportunities.
+<br/>
+
+<a id="connect"></a>
+
+## ◈ Let's Connect
 
 <div align="center">
 
-<a href="mailto:thalladaakshaya@gmail.com"><img src="https://img.shields.io/badge/EMAIL-thalladaakshaya%40gmail.com-7C6EE6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Akshaya"/></a>
+I'm always glad to connect with fellow developers, learn from the community, collaborate on thoughtful projects, and explore **early-career / internship opportunities** in software development, data analytics, and AI/ML.
 
-<a href="https://www.linkedin.com/in/akshaya-thallada-390ab933b/">LinkedIn</a> ·
-<a href="https://github.com/Akshaya-thallada">GitHub</a> ·
-<a href="https://protofilo-wheat-nine.vercel.app/">Portfolio</a>
+<br/>
 
-<br/><br/>
+<p>
+  <a href="mailto:thalladaakshaya@gmail.com?subject=Hello%20Akshaya!">
+    <img src="https://img.shields.io/badge/Say_Hello-👋-7C6EE6?style=for-the-badge" alt="Say Hello"/>
+  </a>
+  <a href="mailto:thalladaakshaya@gmail.com?subject=Internship%20%2F%20Role%20Opportunity">
+    <img src="https://img.shields.io/badge/Discuss_an_Opportunity-💼-0D9488?style=for-the-badge" alt="Discuss an Opportunity"/>
+  </a>
+  <a href="mailto:thalladaakshaya@gmail.com?subject=Let's%20Collaborate%20on%20a%20Project">
+    <img src="https://img.shields.io/badge/Collaborate-🤝-2563EB?style=for-the-badge" alt="Collaborate"/>
+  </a>
+</p>
 
-*Thanks for stopping by — feel free to explore my work.*
+<p>
+  <a href="https://www.linkedin.com/in/akshaya-thallada-390ab933b/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+  <a href="https://github.com/Akshaya-thallada"><b>GitHub</b></a> &nbsp;·&nbsp;
+  <a href="https://protofilo-wheat-nine.vercel.app/"><b>Portfolio</b></a> &nbsp;·&nbsp;
+  <a href="mailto:thalladaakshaya@gmail.com"><b>thalladaakshaya@gmail.com</b></a>
+</p>
+
+<br/>
+
+<!-- ✦ BESPOKE ANIMATED AURORA FOOTER -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
+  <img alt="Always learning. Always building. — Thanks for visiting!" src="./assets/footer-dark.svg" width="100%" />
+</picture>
 
 </div>

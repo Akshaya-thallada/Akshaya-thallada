@@ -1,0 +1,101 @@
+<svg width="1200" height="248" viewBox="0 0 1200 248" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .ptitle { font-family: 'Fira Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 11.5px; font-weight: 700; letter-spacing: 1.8px; fill: #A78BFA; }
+    .psub { font-family: 'Fira Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 10.5px; fill: #8B95B2; }
+  </style>
+
+  <!-- Left Panel: Snapshot Metrics -->
+  <g transform="translate(0, 0)">
+    <rect x="1" y="1" width="586" height="246" rx="18" fill="#111524" stroke="#262C47" stroke-width="1.2"/>
+    <text x="28" y="34" class="ptitle">◈  PROFILE SNAPSHOT</text>
+    <text x="558" y="34" text-anchor="end" class="psub">Verified · Dec 2026</text>
+    <line x1="28" y1="48" x2="558" y2="48" stroke="#1D2238" stroke-width="1"/>
+    
+      <g transform="translate(28, 66)">
+        <rect width="168" height="66" rx="12" fill="#151A2E" stroke="#262C47" stroke-width="1"/>
+        <rect x="0" y="16" width="3.5" height="34" rx="1.75" fill="#A78BFA"/>
+        <text x="18" y="34" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="800" fill="#F1F5F9">21</text>
+        <text x="18" y="52" font-family="'Fira Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="0.8" fill="#8B95B2">PUBLIC REPOS</text>
+      </g>
+      <g transform="translate(210, 66)">
+        <rect width="168" height="66" rx="12" fill="#151A2E" stroke="#262C47" stroke-width="1"/>
+        <rect x="0" y="16" width="3.5" height="34" rx="1.75" fill="#2DD4BF"/>
+        <text x="18" y="34" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="800" fill="#F1F5F9">9.16</text>
+        <text x="18" y="52" font-family="'Fira Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="0.8" fill="#8B95B2">CGPA / 10</text>
+      </g>
+      <g transform="translate(392, 66)">
+        <rect width="168" height="66" rx="12" fill="#151A2E" stroke="#262C47" stroke-width="1"/>
+        <rect x="0" y="16" width="3.5" height="34" rx="1.75" fill="#60A5FA"/>
+        <text x="18" y="34" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="800" fill="#F1F5F9">37</text>
+        <text x="18" y="52" font-family="'Fira Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="0.8" fill="#8B95B2">CONTRIBUTIONS / YR</text>
+      </g>
+      <g transform="translate(28, 146)">
+        <rect width="168" height="66" rx="12" fill="#151A2E" stroke="#262C47" stroke-width="1"/>
+        <rect x="0" y="16" width="3.5" height="34" rx="1.75" fill="#FBBF24"/>
+        <text x="18" y="34" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="800" fill="#F1F5F9">2</text>
+        <text x="18" y="52" font-family="'Fira Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="0.8" fill="#8B95B2">INTERNSHIPS</text>
+      </g>
+      <g transform="translate(210, 146)">
+        <rect width="168" height="66" rx="12" fill="#151A2E" stroke="#262C47" stroke-width="1"/>
+        <rect x="0" y="16" width="3.5" height="34" rx="1.75" fill="#34D399"/>
+        <text x="18" y="34" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="800" fill="#F1F5F9">3</text>
+        <text x="18" y="52" font-family="'Fira Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="0.8" fill="#8B95B2">CERTIFICATIONS</text>
+      </g>
+      <g transform="translate(392, 146)">
+        <rect width="168" height="66" rx="12" fill="#151A2E" stroke="#262C47" stroke-width="1"/>
+        <rect x="0" y="16" width="3.5" height="34" rx="1.75" fill="#FB7185"/>
+        <text x="18" y="34" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="800" fill="#F1F5F9">May '25</text>
+        <text x="18" y="52" font-family="'Fira Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="0.8" fill="#8B95B2">ON GITHUB SINCE</text>
+      </g>
+  </g>
+
+  <!-- Right Panel: Languages by Project Presence -->
+  <g transform="translate(612, 0)">
+    <rect x="1" y="1" width="587" height="246" rx="18" fill="#111524" stroke="#262C47" stroke-width="1.2"/>
+    <text x="28" y="34" class="ptitle" fill="#2DD4BF">◈  LANGUAGES BY PROJECT COUNT</text>
+    <text x="559" y="34" text-anchor="end" class="psub">20 project repos</text>
+    <line x1="28" y1="48" x2="559" y2="48" stroke="#1D2238" stroke-width="1"/>
+    
+      <g transform="translate(28, 62)">
+        <text x="0" y="12" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#CBD5E1">HTML / Web UI</text>
+        <rect x="130" y="2" width="340" height="10" rx="5" fill="#1E243B"/>
+        <rect x="130" y="2" width="340" height="10" rx="5" fill="#2DD4BF">
+          <animate attributeName="opacity" values="0.82;1;0.82" dur="2.40s" repeatCount="indefinite"/>
+        </rect>
+        <text x="482" y="11" font-family="'Fira Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#8B95B2">13 repos</text>
+      </g>
+      <g transform="translate(28, 93)">
+        <text x="0" y="12" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#CBD5E1">Python</text>
+        <rect x="130" y="2" width="340" height="10" rx="5" fill="#1E243B"/>
+        <rect x="130" y="2" width="183" height="10" rx="5" fill="#A78BFA">
+          <animate attributeName="opacity" values="0.82;1;0.82" dur="2.65s" repeatCount="indefinite"/>
+        </rect>
+        <text x="482" y="11" font-family="'Fira Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#8B95B2">7 repos</text>
+      </g>
+      <g transform="translate(28, 124)">
+        <text x="0" y="12" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#CBD5E1">JavaScript</text>
+        <rect x="130" y="2" width="340" height="10" rx="5" fill="#1E243B"/>
+        <rect x="130" y="2" width="104" height="10" rx="5" fill="#FBBF24">
+          <animate attributeName="opacity" values="0.82;1;0.82" dur="2.90s" repeatCount="indefinite"/>
+        </rect>
+        <text x="482" y="11" font-family="'Fira Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#8B95B2">4 repos</text>
+      </g>
+      <g transform="translate(28, 155)">
+        <text x="0" y="12" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#CBD5E1">CSS</text>
+        <rect x="130" y="2" width="340" height="10" rx="5" fill="#1E243B"/>
+        <rect x="130" y="2" width="78" height="10" rx="5" fill="#60A5FA">
+          <animate attributeName="opacity" values="0.82;1;0.82" dur="3.15s" repeatCount="indefinite"/>
+        </rect>
+        <text x="482" y="11" font-family="'Fira Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#8B95B2">3 repos</text>
+      </g>
+      <g transform="translate(28, 186)">
+        <text x="0" y="12" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#CBD5E1">Java · Jupyter</text>
+        <rect x="130" y="2" width="340" height="10" rx="5" fill="#1E243B"/>
+        <rect x="130" y="2" width="52" height="10" rx="5" fill="#FB7185">
+          <animate attributeName="opacity" values="0.82;1;0.82" dur="3.40s" repeatCount="indefinite"/>
+        </rect>
+        <text x="482" y="11" font-family="'Fira Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#8B95B2">2 repos</text>
+      </g>
+    <text x="28" y="228" class="psub">Measured by presence across repos (excludes profile README repo)</text>
+  </g>
+</svg>

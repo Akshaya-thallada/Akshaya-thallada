@@ -1,0 +1,24 @@
+<svg width="1200" height="24" viewBox="0 0 1200 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="divGrad" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#DCE2F0" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#6D5CE7" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#0D9488" stop-opacity="0.7"/>
+      <stop offset="75%" stop-color="#6D5CE7" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#DCE2F0" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="pulseGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7C6EE6" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#0F766E" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#7C6EE6" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <line x1="20" y1="12" x2="572" y2="12" stroke="url(#divGrad)" stroke-width="1.2"/>
+  <line x1="628" y1="12" x2="1180" y2="12" stroke="url(#divGrad)" stroke-width="1.2"/>
+  <rect x="0" y="11" width="180" height="2" rx="1" fill="url(#pulseGrad)">
+    <animate attributeName="x" values="-180;1200" dur="5.5s" repeatCount="indefinite"/>
+  </rect>
+  <path d="M600 4 L603 9.5 L608.5 12 L603 14.5 L600 20 L597 14.5 L591.5 12 L597 9.5 Z" fill="#7C6EE6">
+    <animate attributeName="opacity" values="0.65;1;0.65" dur="2.8s" repeatCount="indefinite"/>
+  </path>
+</svg>
