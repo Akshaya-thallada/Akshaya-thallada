@@ -239,31 +239,7 @@ Interactive showcase — click **Inspect highlights** inside any card to peek un
   <img alt="" src="./assets/divider-light.svg" width="100%" />
 </picture>
 
-<a id="journey"></a>
-## ◈ Journey, Experience & Certifications
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/journey-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/journey-light.svg" />
-  <img alt="Akshaya's engineering timeline from 2023 to 2027" src="./assets/journey-dark.svg" width="100%" />
-</picture>
-
-<br/><br/>
-<details>
-  <summary><b>🏆 Certifications &amp; Continuous Learning</b></summary>
-  <br/>
-
-  - **Python Programming** — Cisco Networking Academy
-  - **C &amp; Advanced C Programming** — Cisco Networking Academy
-  - **Cambridge Advanced English** Certificate
-  - **Also Learning:** ServiceNow · Gwing · Cisco
-
-</details>
-
-<picture>
- <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
-  <img alt="" src="./assets/divider-light.svg" width="100%" />
-</picture>
 
 <a id="analytics"></a>
 
