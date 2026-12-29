@@ -168,18 +168,6 @@ Interactive showcase — click **Inspect highlights** inside any card to peek un
       <a href="https://github.com/Akshaya-thallada/protofilo"><img src="https://img.shields.io/badge/Source-↗-1F2937?style=for-the-badge" alt="Portfolio Repo"/></a>
     </td>
   </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <h3>🤟 SignLearn — <sub><em>Learn Without Barriers (Portfolio Prototype)</em></sub></h3>
-      <p>An accessible learning companion concept for children, combining structured learning resources with <strong>camera-based sign input</strong>, <strong>voice output</strong>, and <strong>chatbot support</strong>.</p>
-      <p>
-        <img src="https://img.shields.io/badge/React-151A2C?style=flat-square&logo=react&logoColor=60A5FA" alt="React"/>
-        <img src="https://img.shields.io/badge/Tailwind_CSS-151A2C?style=flat-square&logo=tailwindcss&logoColor=2DD4BF" alt="Tailwind CSS"/>
-        <img src="https://img.shields.io/badge/AI_Accessibility-151A2C?style=flat-square" alt="AI Accessibility"/>
-        <img src="https://img.shields.io/badge/Status-Repo_Coming_Soon-262C47?style=flat-square" alt="Repo Coming Soon"/>
-      </p>
-    </td>
-  </tr>
 </table>
 
 <!-- ✦ INTERACTIVE ARCHIVE DRAWER -->
@@ -193,11 +181,8 @@ Interactive showcase — click **Inspect highlights** inside any card to peek un
   | **Retina Segmentation (`IPD2`)** | Deep Learning · Imaging | Python · Keras | [Repo ↗](https://github.com/Akshaya-thallada/IPD2) |
   | **Heart Disease Prediction (`edunet`)** | ML · Data Science | Jupyter Notebook | [Repo ↗](https://github.com/Akshaya-thallada/edunet) |
   | **Spring Boot Backend (`nextfileld1`)** | Backend · Security | Java · Spring Boot · PostgreSQL | [Repo ↗](https://github.com/Akshaya-thallada/nextfileld1) |
-  | **Salary Regression App (`Regressionproject`)** | ML · Regression | Python · CSV Dataset | [Repo ↗](https://github.com/Akshaya-thallada/Regressionproject) |
-  | **Sentiment &amp; Blog Platform (`Mirco-IT-Internship`)** | NLP · Web | Python · HTML | [Repo ↗](https://github.com/Akshaya-thallada/Mirco-IT-Internship) |
-  | **Retail Sales Analytics (`thrinax4`)** | Data Analytics | Python | [Repo ↗](https://github.com/Akshaya-thallada/thrinax4) |
-  | **EDA, ML &amp; Student Dashboards (`thrinax*`)** | Visualization | HTML · CSS · JS | [Explore ↗](https://github.com/Akshaya-thallada?tab=repositories) |
-  | **Frontend Builds (`ApexPlanet` · `Gwing-internship`)** | Web Development | HTML · CSS · JavaScript | [ApexPlanet ↗](https://github.com/Akshaya-thallada/ApexPlanet) |
+
+  
 
 </details>
 
@@ -265,19 +250,6 @@ Interactive showcase — click **Inspect highlights** inside any card to peek un
 </picture>
 
 <br/><br/>
-
-<details open>
-  <summary><b>💼 Internships &amp; Hands-On Experience</b></summary>
-  <br/>
-
-  - **Virtual Intern — Microsoft Azure** · *Edunet Foundation* (`May 2025 – June 2025`)
-    - Practiced cloud fundamentals on Microsoft Azure, including virtual machines, storage accounts, and related services.
-  - **Frontend Development Intern** · *ApexPlanet* (`May 2025 – June 2025`)
-    - Built responsive web pages using HTML, CSS, and JavaScript.
-    - Deployed project deliverables using GitHub Pages.
-
-</details>
-
 <details>
   <summary><b>🏆 Certifications &amp; Continuous Learning</b></summary>
   <br/>
