@@ -54,16 +54,19 @@
 
 <br/>
 
-I'm a **Computer Science & Engineering** undergraduate specializing in **Data Science** at **Malla Reddy Engineering College for Women, Hyderabad** (Class of 2027), maintaining a **9.16 / 10 CGPA through Semester 6**. I love transforming complex ideas into practical, accessible software — especially where **AI, data, and clean web design** meet.
+> *Curious by nature. Practical by design.*
+
+I'm a **Computer Science & Engineering** undergraduate specializing in **Data Science** at **Malla Reddy Engineering College for Women, Hyderabad** (Class of 2027), maintaining a **9.16 / 10 CGPA through Semester 6**. I love turning complex ideas into practical, accessible software — especially where **AI, data, and human-centered web design** meet.
 
 <!-- ✦ INTERACTIVE EXPANDABLE PROFILE DRAWERS -->
 <details>
-  <summary><b>⚡ Click to expand — What I'm focused on &amp; currently exploring</b></summary>
+  <summary><b>⚡ Click to expand — What I'm focused on &amp; what I value</b></summary>
   <br/>
 
   - 🎓 **Education:** B.Tech CSE — Data Science · MRECW Hyderabad *(2023 – 2027)*
-  - 🧠 **AI / ML &amp; GenAI:** Natural Language Processing, offline LLM workflows (Ollama), and Retrieval-Augmented Generation (RAG)
-  - 🛠️ **Building:** Practical full-stack apps using Python, Flask, FastAPI, React, Vite, and Microsoft Azure
+  - 🧠 **AI / ML &amp; GenAI:** Natural Language Processing, NLTK, offline LLM workflows (Ollama), and Retrieval-Augmented Generation (RAG)
+  - 🛠️ **Building:** Practical full-stack apps using Python, Flask, FastAPI, React, REST APIs, SQL, and Microsoft Azure
+  - ✨ **What I value:** Clear problem-solving, continuous learning, user-focused thinking, and genuinely useful technology
   - 🌱 **Open To:** Software development, data analytics, and AI/ML internships or fresher opportunities
   - 📍 **Based In:** Hyderabad, India *(IST · UTC+5:30)*
 
@@ -79,7 +82,7 @@ I'm a **Computer Science & Engineering** undergraduate specializing in **Data Sc
   "role": "CSE (Data Science) Undergraduate · Class of 2027",
   "institution": "Malla Reddy Engineering College for Women, Hyderabad",
   "cgpa": "9.16 / 10 (through Semester 6)",
-  "interests": ["AI / ML", "NLP", "RAG", "Full-Stack Web", "Data Analytics"],
+  "interests": ["AI / ML", "Generative AI", "NLP & NLTK", "RAG", "Full-Stack Web", "SQL & Data"],
   "open_to": ["Internships", "Fresher SWE Roles", "AI/ML & Data Projects"],
   "portfolio": "https://protofilo-wheat-nine.vercel.app/",
   "contact": "thalladaakshaya@gmail.com"
@@ -111,6 +114,7 @@ Interactive showcase — click **Inspect highlights** inside any card to peek un
     <td width="50%" valign="top">
       <h3>🌾 BharatSaarthi</h3>
       <p><strong>Offline voice-first AI for rural India</strong></p>
+      <p><sub><em>"నమస్కారం · नमस्ते · Hello — How can I find schemes for my family?"</em></sub></p>
       <p>Digital village helper designed to guide citizens through healthcare, farming, and government schemes — offline and in local languages using RAG concepts.</p>
       <p>
         <img src="https://img.shields.io/badge/Python-151A2C?style=flat-square&logo=python&logoColor=A78BFA" alt="Python"/>
@@ -133,7 +137,7 @@ Interactive showcase — click **Inspect highlights** inside any card to peek un
     <td width="50%" valign="top">
       <h3>🧭 AI Career Guidance Platform</h3>
       <p><strong>Personalized career &amp; placement intelligence</strong></p>
-      <p>Full-stack AI platform helping students build tailored career roadmaps from their academic profile, skills, projects, and goals.</p>
+      <p>Full-stack AI platform for profile analysis, resume insights, and personalized career roadmaps based on academic profile, skills, projects, and goals.</p>
       <p>
         <img src="https://img.shields.io/badge/React_18-151A2C?style=flat-square&logo=react&logoColor=60A5FA" alt="React"/>
         <img src="https://img.shields.io/badge/Tailwind-151A2C?style=flat-square&logo=tailwindcss&logoColor=2DD4BF" alt="Tailwind"/>
@@ -200,6 +204,18 @@ Interactive showcase — click **Inspect highlights** inside any card to peek un
       <a href="https://github.com/Akshaya-thallada/protofilo"><img src="https://img.shields.io/badge/Source-↗-1F2937?style=for-the-badge" alt="Portfolio Repo"/></a>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>🤟 SignLearn — <sub><em>Learn Without Barriers (Portfolio Prototype)</em></sub></h3>
+      <p>An accessible learning companion concept for children, combining structured learning resources with <strong>camera-based sign input</strong>, <strong>voice output</strong>, and <strong>chatbot support</strong>.</p>
+      <p>
+        <img src="https://img.shields.io/badge/React-151A2C?style=flat-square&logo=react&logoColor=60A5FA" alt="React"/>
+        <img src="https://img.shields.io/badge/Tailwind_CSS-151A2C?style=flat-square&logo=tailwindcss&logoColor=2DD4BF" alt="Tailwind CSS"/>
+        <img src="https://img.shields.io/badge/AI_Accessibility-151A2C?style=flat-square" alt="AI Accessibility"/>
+        <img src="https://img.shields.io/badge/Status-Repo_Coming_Soon-262C47?style=flat-square" alt="Repo Coming Soon"/>
+      </p>
+    </td>
+  </tr>
 </table>
 
 <!-- ✦ INTERACTIVE ARCHIVE DRAWER -->
@@ -250,7 +266,7 @@ Interactive showcase — click **Inspect highlights** inside any card to peek un
 
 <br/><br/>
 
-<sub>Core CS: Data Structures &amp; Algorithms · Object-Oriented Programming · DBMS · Machine Learning · NLP · RAG Fundamentals</sub>
+<sub>Core CS &amp; AI: DSA · OOP · DBMS · SQL · Machine Learning · NLP · NLTK · Generative AI · RAG Fundamentals · REST APIs</sub>
 
 </div>
 
@@ -262,9 +278,9 @@ Interactive showcase — click **Inspect highlights** inside any card to peek un
 
   | Category | Tools | Seen In |
   | :--- | :--- | :--- |
-  | **AI / ML &amp; GenAI** | Python, Ollama, RAG, Keras, scikit-learn, NLP | [BharatSaarthi](https://github.com/Akshaya-thallada/ai_for_bharat1) · [IPD1](https://github.com/Akshaya-thallada/IPD1) · [IPD2](https://github.com/Akshaya-thallada/IPD2) · [edunet](https://github.com/Akshaya-thallada/edunet) |
-  | **Frontend** | React 18, Vite, Redux, Tailwind, HTML/CSS/JS | [AI Career Guidance](https://github.com/Akshaya-thallada/Ai-Carrier-guidance) · [PharmaCMS](https://github.com/Akshaya-thallada/auxio) · [Portfolio](https://github.com/Akshaya-thallada/protofilo) |
-  | **Backend &amp; APIs** | Flask, FastAPI, Uvicorn, Spring Boot | [BharatSaarthi](https://github.com/Akshaya-thallada/ai_for_bharat1) · [AI Career Guidance](https://github.com/Akshaya-thallada/Ai-Carrier-guidance) · [nextfileld1](https://github.com/Akshaya-thallada/nextfileld1) |
+  | **AI / ML &amp; GenAI** | Python, Generative AI, Ollama, RAG, Keras, scikit-learn, NLP, NLTK | [BharatSaarthi](https://github.com/Akshaya-thallada/ai_for_bharat1) · [IPD1](https://github.com/Akshaya-thallada/IPD1) · [IPD2](https://github.com/Akshaya-thallada/IPD2) · [edunet](https://github.com/Akshaya-thallada/edunet) |
+  | **Frontend** | React 18, Vite, Redux, Tailwind CSS, HTML/CSS/JS | [AI Career Guidance](https://github.com/Akshaya-thallada/Ai-Carrier-guidance) · [PharmaCMS](https://github.com/Akshaya-thallada/auxio) · [Portfolio](https://github.com/Akshaya-thallada/protofilo) · SignLearn |
+  | **Backend &amp; APIs** | Flask, FastAPI, REST APIs, Uvicorn, Spring Boot | [BharatSaarthi](https://github.com/Akshaya-thallada/ai_for_bharat1) · [AI Career Guidance](https://github.com/Akshaya-thallada/Ai-Carrier-guidance) · [nextfileld1](https://github.com/Akshaya-thallada/nextfileld1) |
   | **Data &amp; Cloud** | Microsoft Azure, SQL (MySQL / PostgreSQL), Docker, Nginx | [PharmaCMS](https://github.com/Akshaya-thallada/auxio) · [nextfileld1](https://github.com/Akshaya-thallada/nextfileld1) · Edunet Azure Internship |
 
 </details>
@@ -299,12 +315,13 @@ Interactive showcase — click **Inspect highlights** inside any card to peek un
 </details>
 
 <details>
-  <summary><b>🏆 Certifications &amp; Credentials</b></summary>
+  <summary><b>🏆 Certifications &amp; Continuous Learning</b></summary>
   <br/>
 
   - **Python Programming** — Cisco Networking Academy
   - **C &amp; Advanced C Programming** — Cisco Networking Academy
-  - **Cambridge English Certificate**
+  - **Cambridge Advanced English** Certificate
+  - **Also Learning:** ServiceNow · Gwing · Cisco
 
 </details>
 
