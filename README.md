@@ -240,8 +240,7 @@ Interactive showcase — click **Inspect highlights** inside any card to peek un
 </picture>
 
 <a id="journey"></a>
-
-## ◈ Journey, Experience &amp; Certifications
+## ◈ Journey, Experience & Certifications
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/journey-dark.svg" />
@@ -262,7 +261,7 @@ Interactive showcase — click **Inspect highlights** inside any card to peek un
 </details>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+ <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
   <img alt="" src="./assets/divider-light.svg" width="100%" />
 </picture>
 
