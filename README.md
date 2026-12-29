@@ -11,15 +11,6 @@
 
 <br/><br/>
 
-<!-- ✦ INTERACTIVE QUICK-JUMP NAVIGATION -->
-<p>
-  <a href="#about"><img src="https://img.shields.io/badge/01_ABOUT-111524?style=for-the-badge&logoColor=white" alt="Jump to About"/></a>
-  <a href="#projects"><img src="https://img.shields.io/badge/02_PROJECTS-111524?style=for-the-badge&logoColor=white" alt="Jump to Projects"/></a>
-  <a href="#stack"><img src="https://img.shields.io/badge/03_TECH_STACK-111524?style=for-the-badge&logoColor=white" alt="Jump to Tech Stack"/></a>
-  <a href="#journey"><img src="https://img.shields.io/badge/04_JOURNEY-111524?style=for-the-badge&logoColor=white" alt="Jump to Journey"/></a>
-  <a href="#analytics"><img src="https://img.shields.io/badge/05_ANALYTICS-111524?style=for-the-badge&logoColor=white" alt="Jump to Analytics"/></a>
-  <a href="#connect"><img src="https://img.shields.io/badge/06_CONNECT-7C6EE6?style=for-the-badge&logoColor=white" alt="Jump to Connect"/></a>
-</p>
 
 <!-- ✦ LIVE TYPING TAGLINE -->
 <a href="https://github.com/Akshaya-thallada">
